@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Live Gold & Silver Rates in Bemetara",
   description:
-    "Today’s gold and silver rates for India (duty and GST included), published by Sharda Jewellers Bemetara — useful for buyers across Chhattisgarh planning purchases.",
+    "Today’s gold and silver rates for India, published by Sharda Jewellers Bemetara — useful for buyers across Chhattisgarh planning purchases.",
   alternates: { canonical: new URL("/rates", SITE_URL).toString() },
   openGraph: {
     title: "Live Gold & Silver Rates | Sharda Jewellers Bemetara",
@@ -56,8 +56,7 @@ export default async function RatesPage() {
             </h1>
             <div className="section-divider mt-6" />
             <p className="mx-auto mt-6 max-w-md text-sm text-ivory/35">
-              India retail &middot; Import Duty ({rates.importDuty}%) + GST ({rates.gst}%) included
-              &middot; {rates.updatedAt}
+              India retail rates &middot; {rates.updatedAt}
             </p>
           </AnimateIn>
         </div>
@@ -123,36 +122,6 @@ export default async function RatesPage() {
                 <p className="mt-1 text-[10px] uppercase tracking-[0.3em] text-warm-gray-light">per kilogram</p>
               </div>
             </AnimateIn>
-          </div>
-        </FadeInSection>
-      </section>
-
-      {/* Tax */}
-      <section className="bg-ivory py-24">
-        <FadeInSection className="mx-auto max-w-4xl px-6 lg:px-8">
-          <div className="border border-charcoal/5 bg-white">
-            <div className="border-b border-charcoal/5 p-8 text-center">
-              <h3 className="font-serif text-xl font-bold text-charcoal">Price Composition</h3>
-            </div>
-            <div className="grid gap-px bg-charcoal/5 sm:grid-cols-3">
-              <div className="bg-white p-8 text-center">
-                <p className="font-serif text-3xl font-bold text-gold">{rates.importDuty}%</p>
-                <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-charcoal">Import Duty</p>
-              </div>
-              <div className="bg-white p-8 text-center">
-                <p className="font-serif text-3xl font-bold text-gold">{rates.gst}%</p>
-                <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-charcoal">GST</p>
-              </div>
-              <div className="bg-white p-8 text-center">
-                <p className="font-serif text-3xl font-bold text-gold">Varies</p>
-                <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-charcoal">Making Charges</p>
-              </div>
-            </div>
-            <div className="border-t border-charcoal/5 p-6 text-center">
-              <p className="text-xs text-warm-gray">
-                International spot + import duty + GST. Making charges are additional. Visit store for final pricing.
-              </p>
-            </div>
           </div>
         </FadeInSection>
       </section>

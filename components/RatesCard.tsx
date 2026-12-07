@@ -84,8 +84,7 @@ export default function RatesCard({ rates }: { rates: Rates }) {
       {/* Footer */}
       <div className="border-t border-charcoal/5 bg-cream/50 px-8 py-4 text-center">
         <p className="text-[10px] text-warm-gray">
-          Incl. Import Duty ({rates.importDuty}%) + GST ({rates.gst}%) &middot;
-          Making charges extra &middot; Updated {rates.updatedAt}
+          Updated {rates.updatedAt}
         </p>
       </div>
     </div>
