@@ -2,7 +2,7 @@
 export const SITE_URL = "https://www.shardazaveri.com";
 
 /** Brand image links are served from the shardajewelers.com domain. */
-export const BRAND_ASSET_URL = "https://shardajewelers.com";
+export const BRAND_ASSET_URL = "https://www.shardajewelers.com";
 export const LOGO_URL = `${BRAND_ASSET_URL}/sharda-logo.png`;
 export const SHARE_IMAGE = {
   url: `${BRAND_ASSET_URL}/og-image.png`,
