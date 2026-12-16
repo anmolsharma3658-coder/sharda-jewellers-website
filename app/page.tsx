@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import AnimateIn from "@/components/AnimateIn";
+import BrandSeal from "@/components/BrandSeal";
 import RatesCard from "@/components/RatesCard";
 import GenerationalStory from "@/components/GenerationalStory";
 import CustomizationJourney from "@/components/CustomizationJourney";
@@ -34,7 +35,8 @@ export default async function Home() {
         overlay="gradient-left"
         priority
       >
-        <div className="mx-auto max-w-7xl px-6 lg:px-8 [@media(max-height:820px)]:pt-32">
+        {/* Equal top and bottom padding keeps the text centred while always clearing the fixed header. */}
+        <div className="mx-auto max-w-7xl px-6 py-32 md:py-40 lg:px-8">
           <AnimateIn delay={0.3} direction="none">
             <p className="text-[10px] font-semibold uppercase tracking-[0.5em] text-gold/80">
               Est. 1971 &middot; Bemetara, Chhattisgarh
@@ -120,7 +122,7 @@ export default async function Home() {
           <h2 className="mt-4 font-serif text-4xl font-bold text-charcoal sm:text-5xl">
             Rooted in Chhattisgarh
           </h2>
-          <div className="section-divider mt-6" />
+          <BrandSeal className="mt-6" />
           <p className="mt-6 text-base leading-relaxed text-warm-gray sm:text-lg">
             Every region has its own jewellery language. These are the ornaments of Chhattisgarh —
             designs that have adorned the women of this land for centuries.
@@ -210,7 +212,7 @@ export default async function Home() {
             <h2 className="mt-4 font-serif text-4xl font-bold text-charcoal sm:text-5xl">
               Today&apos;s Rates
             </h2>
-            <div className="section-divider mt-6" />
+            <BrandSeal className="mt-6" />
             <p className="mt-6 text-warm-gray">
               Live prices updated every 30 minutes. Indian taxes included. No surprises.
             </p>
