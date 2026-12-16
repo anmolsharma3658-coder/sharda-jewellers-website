@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import AnimateIn from "@/components/AnimateIn";
 
 const LINKS = [
   { label: "Collections", href: "/gallery" },
@@ -10,19 +11,30 @@ const LINKS = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-charcoal/5 bg-charcoal text-ivory/70">
+    <footer className="relative overflow-hidden border-t border-charcoal/5 bg-charcoal text-ivory/70">
+      <div aria-hidden className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/40 to-transparent" />
+      <Image
+        src="/sharda-logo.png"
+        alt=""
+        aria-hidden
+        width={200}
+        height={200}
+        className="pointer-events-none absolute right-10 top-10 hidden h-[200px] w-[200px] select-none opacity-[0.05] lg:block"
+      />
       {/* Main */}
-      <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl gap-12 px-6 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         {/* Brand */}
         <div className="sm:col-span-2 lg:col-span-1">
           <div className="flex items-center gap-4">
-            <Image
-              src="/sharda-logo.png"
-              alt="Sharda Jewellers logo"
-              width={80}
-              height={80}
-              className="h-20 w-20 shrink-0"
-            />
+            <AnimateIn direction="none" className="shrink-0">
+              <Image
+                src="/sharda-logo.png"
+                alt="Sharda Jewellers logo"
+                width={80}
+                height={80}
+                className="h-20 w-20"
+              />
+            </AnimateIn>
             <p className="font-serif text-xl font-bold tracking-wide text-ivory">
               SHARDA
               <span className="ml-1.5 text-[10px] font-medium uppercase tracking-[0.3em] text-gold">
@@ -111,7 +123,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-ivory/5">
+      <div className="relative border-t border-ivory/5">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-6 sm:flex-row lg:px-8">
           <p className="text-xs text-ivory/30">
             &copy; {new Date().getFullYear()} Sharda Jewellers. All rights reserved.

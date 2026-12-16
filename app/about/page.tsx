@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import AnimateIn from "@/components/AnimateIn";
+import BrandSeal from "@/components/BrandSeal";
 import { FullBleedImage, FadeInSection, ScaleImage } from "@/components/ScrollReveal";
 import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 
@@ -106,7 +107,7 @@ export default function AboutPage() {
         <FadeInSection className="mx-auto max-w-3xl px-6 text-center lg:px-8">
           <p className="text-[10px] font-semibold uppercase tracking-[0.5em] text-gold/60">Milestones</p>
           <h2 className="mt-4 font-serif text-4xl font-bold text-charcoal">Our Journey</h2>
-          <div className="section-divider mt-6" />
+          <BrandSeal className="mt-6" />
         </FadeInSection>
 
         <div className="mx-auto mt-16 max-w-2xl px-6 lg:px-8">
