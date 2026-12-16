@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import AnimateIn from "@/components/AnimateIn";
 import { FullBleedImage, FadeInSection, ScaleImage } from "@/components/ScrollReveal";
-import { SITE_URL } from "@/lib/seo";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Our Story — Three Generations in Bemetara",
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Our Story | Sharda Jewellers Bemetara Since 1971",
     url: new URL("/about", SITE_URL).toString(),
+    images: [SHARE_IMAGE],
   },
 };
 

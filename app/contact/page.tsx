@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AnimateIn from "@/components/AnimateIn";
 import { FullBleedImage, FadeInSection } from "@/components/ScrollReveal";
-import { SITE_URL } from "@/lib/seo";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Contact — Visit or WhatsApp Bemetara Jewellers",
@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Sharda Jewellers | Bemetara",
     url: new URL("/contact", SITE_URL).toString(),
+    images: [SHARE_IMAGE],
   },
 };
 

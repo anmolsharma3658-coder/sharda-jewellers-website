@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import JsonLd from "@/components/JsonLd";
-import { SITE_URL } from "@/lib/seo";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -56,26 +56,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: "Sharda Jewellers",
-    images: [
-      {
-        url: "/sharda-logo.png",
-        alt: "Sharda Jewellers — gold and diamond jewellers in Bemetara, Chhattisgarh",
-      },
-    ],
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "Sharda Jewellers — Bemetara, Chhattisgarh Since 1971",
     description:
       "Gold, silver & diamond jewellery with in-house manufacturing. Visit or WhatsApp for rates and custom design.",
-    images: ["/sharda-logo.png"],
-  },
-  icons: {
-    icon: [
-      { url: "/icon", type: "image/png" },
-      { url: "/sharda-logo.png", type: "image/png" },
-    ],
-    apple: [{ url: "/sharda-logo.png", type: "image/png" }],
+    images: [SHARE_IMAGE],
   },
 };
 

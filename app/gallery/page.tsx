@@ -3,7 +3,7 @@ import { FullBleedImage, FadeInSection } from "@/components/ScrollReveal";
 import AnimateIn from "@/components/AnimateIn";
 import GalleryGrid from "@/components/GalleryGrid";
 import { getStorePhotos } from "@/lib/photos";
-import { SITE_URL } from "@/lib/seo";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Gold & Diamond Jewellery Collections",
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description:
       "Gold necklaces, bangles, bridal sets and diamond jewellery from family jewellers in Bemetara since 1971.",
     url: new URL("/gallery", SITE_URL).toString(),
+    images: [SHARE_IMAGE],
   },
 };
 

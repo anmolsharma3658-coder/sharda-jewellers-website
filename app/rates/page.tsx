@@ -3,7 +3,7 @@ import Link from "next/link";
 import AnimateIn from "@/components/AnimateIn";
 import { FullBleedImage, FadeInSection } from "@/components/ScrollReveal";
 import { getRates } from "@/lib/rates";
-import { SITE_URL } from "@/lib/seo";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Live Gold & Silver Rates in Bemetara",
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Live Gold & Silver Rates | Sharda Jewellers Bemetara",
     url: new URL("/rates", SITE_URL).toString(),
+    images: [SHARE_IMAGE],
   },
 };
 

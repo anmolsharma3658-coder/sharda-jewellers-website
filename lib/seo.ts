@@ -1,6 +1,16 @@
 /** Canonical site URL and shared SEO constants (NAP, schema). */
 export const SITE_URL = "https://www.shardazaveri.com";
 
+/** Brand image links are served from the shardajewelers.com domain. */
+export const BRAND_ASSET_URL = "https://shardajewelers.com";
+export const LOGO_URL = `${BRAND_ASSET_URL}/sharda-logo.png`;
+export const SHARE_IMAGE = {
+  url: `${BRAND_ASSET_URL}/og-image.png`,
+  width: 1200,
+  height: 630,
+  alt: "Sharda Jewellers — gold and diamond jewellers in Bemetara, Chhattisgarh",
+} as const;
+
 /** Appended to image alt text for local relevance (avoid stuffing visible copy). */
 export const IMAGE_ALT_SUFFIX = " — Sharda Jewellers, Bemetara";
 
@@ -34,7 +44,8 @@ export function localBusinessJsonLd() {
         description:
           "Family-run gold, silver and diamond jewellers in Bemetara, Chhattisgarh since 1971. BIS hallmarked jewellery, bridal sets, custom design and in-house manufacturing.",
         url: SITE_URL,
-        image: `${SITE_URL}/sharda-logo.png`,
+        image: SHARE_IMAGE.url,
+        logo: LOGO_URL,
         telephone: BUSINESS.phones,
         priceRange: "$$",
         foundingDate: BUSINESS.foundingYear,
