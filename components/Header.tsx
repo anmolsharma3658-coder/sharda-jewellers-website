@@ -32,33 +32,21 @@ export default function Header() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
-          <div className="relative h-10 w-10 overflow-hidden rounded-full border border-gold/40 bg-ivory/70">
-            <Image
-              src="/sharda-logo.png"
-              alt="Sharda Jewellers logo"
-              fill
-              className="object-cover"
-              sizes="40px"
-              priority
-            />
-          </div>
-          <div>
-            <span
-              className={`font-serif text-xl font-bold tracking-wide transition-colors duration-300 sm:text-2xl ${
-                scrolled ? "text-charcoal" : "text-ivory"
-              }`}
-            >
-              SHARDA
-            </span>
-            <span
-              className={`ml-1.5 text-[10px] font-medium uppercase tracking-[0.3em] transition-colors duration-300 sm:text-xs ${
-                scrolled ? "text-gold" : "text-gold-light"
-              }`}
-            >
-              Jewellers
-            </span>
-          </div>
+        {/* Cream panel keeps the maroon Hindi lines legible over the dark hero. */}
+        <Link
+          href="/"
+          className="flex shrink-0 items-center rounded-md bg-[#FBF4EA] px-3 py-1.5"
+          onClick={() => setOpen(false)}
+        >
+          <Image
+            src="/sharda-logo-wide-header.png"
+            alt="Sharda Jewellers logo"
+            width={623}
+            height={240}
+            className="h-14 w-auto md:h-20"
+            sizes="(min-width: 768px) 208px, 146px"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav */}

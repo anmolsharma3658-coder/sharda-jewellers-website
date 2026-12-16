@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const LINKS = [
@@ -14,12 +15,21 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         {/* Brand */}
         <div className="sm:col-span-2 lg:col-span-1">
-          <p className="font-serif text-xl font-bold tracking-wide text-ivory">
-            SHARDA
-            <span className="ml-1.5 text-[10px] font-medium uppercase tracking-[0.3em] text-gold">
-              Jewellers
-            </span>
-          </p>
+          <div className="flex items-center gap-4">
+            <Image
+              src="/sharda-logo.png"
+              alt="Sharda Jewellers logo"
+              width={80}
+              height={80}
+              className="h-20 w-20 shrink-0"
+            />
+            <p className="font-serif text-xl font-bold tracking-wide text-ivory">
+              SHARDA
+              <span className="ml-1.5 text-[10px] font-medium uppercase tracking-[0.3em] text-gold">
+                Jewellers
+              </span>
+            </p>
+          </div>
           <p className="mt-4 text-sm leading-relaxed">
             Three generations of trust in gold, silver &amp; diamond jewellery.
             Since 1971 — Bemetara, Chhattisgarh.
