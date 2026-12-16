@@ -34,7 +34,7 @@ export default async function Home() {
         overlay="gradient-left"
         priority
       >
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8 [@media(max-height:820px)]:pt-32">
           <AnimateIn delay={0.3} direction="none">
             <p className="text-[10px] font-semibold uppercase tracking-[0.5em] text-gold/80">
               Est. 1971 &middot; Bemetara, Chhattisgarh
